@@ -2,6 +2,8 @@
 
 Este cuestionario consta de 20 preguntas con una escala de puntaje sugerida de 1 a 4.
 
+## ‼️Por favor lea cada pregunta en voz alta y contestela en menos de 1 minuto.
+
 ## Programación Orientada a Objetos y Java
 
 **1. ¿Qué diferencia hay entre una interfaz y una clase abstracta?**
